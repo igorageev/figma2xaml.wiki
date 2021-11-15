@@ -1,3 +1,4 @@
+# Reference
 The main states of the plugin.
 
 ## Code viewer
