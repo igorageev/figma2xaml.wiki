@@ -12,7 +12,7 @@ Here is a list of features that are supported by the current version of the plug
 | [RotateTransform](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.rotatetransform) | Rotates an object clockwise about a specified point in a 2-D x-y coordinate system |
 | [Brush](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.geometrydrawing.brush) | Defines objects used to paint graphical objects              |
 | [LinearGradientBrush](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.lineargradientbrush) | Paints an area with a linear gradient                        |
-| [RadialGradientBrush](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.radialgradientbrush) | Paints an area with a radial gradient. Supported without RelativeTransform |
+| [RadialGradientBrush](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.radialgradientbrush) | Paints an area with a radial gradient |
 | [Pen](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.geometrydrawing.pen) | Describes how a shape is outlined                            |
 | [Transparent color](https://docs.microsoft.com/en-us/dotnet/api/system.windows.media.color.a) | The alpha channel of a Color structure determines the amount of transparency the Color has. |
 
